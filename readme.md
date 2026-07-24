@@ -1,3 +1,5 @@
+Video : https://www.youtube.com/watch?v=7JsnCk38ano
+
 ######## Antrenament + Testare model ############
 1. Este necesar python + urmatoarele pachete : 
 pip install numpy
