@@ -14,8 +14,8 @@ pip install tflite-runtime
         \metal
         \unknown
 
-Ambele foldere din repository contine, doar cateva poze orientativ, pentru rulare
-Atat antrenamentul, cat si testarea ar dura foarte mult cu setul complet in lipsa unei placi video puternice
+Ambele foldere din repository contin doar cateva poze orientativ, pentru rulare
+Atat antrenamentul cat si testarea ar dura foarte mult cu setul complet in lipsa unei placi video puternice
 
 ######## ESP8266 ###########
 1. Necesar Arduino IDE
